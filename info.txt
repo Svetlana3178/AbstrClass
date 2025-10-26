@@ -1,0 +1,15 @@
+OOP_Final/
+│
+├── main.cpp
+│
+├── Creature.h
+├── Creature.cpp
+│
+├── FireMonstr.h
+├── FireMonstr.cpp
+│
+├── IceMonstr.h
+├── IceMonstr.cpp
+│
+├── RegenerationMixin.h
+└── CriticalHitMixin.h
